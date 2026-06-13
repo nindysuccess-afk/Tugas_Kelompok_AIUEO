@@ -107,6 +107,17 @@
                         class="w-full mt-6 bg-green-600 hover:bg-green-700 transition text-white font-semibold py-3 rounded-xl shadow-lg hover:shadow-xl">
 
                         Login
+
+<a
+    href="#"
+    class="w-full mt-3 flex items-center justify-center gap-2 border border-gray-300 bg-white hover:bg-gray-50 text-gray-700 font-semibold py-3 rounded-xl shadow"
+>
+    <img
+        src="https://www.svgrepo.com/show/475656/google-color.svg"
+        width="20"
+    >
+    Login dengan Google
+</a>
                     </button>
                 </form>
 
