@@ -1,5 +1,5 @@
 <x-guest-layout>
-<!-- Background Image -->
+<!-- Improvement by denji almessi -->
         <div class="absolute inset-0">
             <img src="{{ asset('asset/sekolah.png') }}"
                 alt="Background Sekolah"
@@ -43,7 +43,7 @@
                     <!-- Email -->
                     <div>
                         <label class="block text-sm font-semibold text-gray-700 mb-2">
-                            Email
+                            masukan emaiiilll di sini
                         </label>
 
                         <input
