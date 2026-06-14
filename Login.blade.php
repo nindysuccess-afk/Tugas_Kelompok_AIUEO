@@ -43,7 +43,7 @@
                     <!-- Email -->
                     <div>
                         <label class="block text-sm font-semibold text-gray-700 mb-2">
-                            masukan emaiiilll di sini
+                           masukan email di sini
                         </label>
 
                         <input
