@@ -100,7 +100,7 @@
                             </a>
                         @endif
                     </div>
-
+<!-- TODO: Verifikasi dua langkah -->
                     <!-- Button Login -->
                     <button
                         type="submit"
@@ -109,7 +109,7 @@
                         Login
                     </button>
                 </form>
-
+<a href="#">Daftar Akun</a>
             </div>
         </div>
     </div>
