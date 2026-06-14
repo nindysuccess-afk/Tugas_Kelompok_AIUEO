@@ -107,6 +107,9 @@
                         class="w-full mt-6 bg-green-600 hover:bg-green-700 transition text-white font-semibold py-3 rounded-xl shadow-lg hover:shadow-xl">
 
                         Login
+                        <a href="#" class="block text-center mt-3 text-red-600">
+    Login dengan Google
+</a>
                     </button>
                 </form>
 
